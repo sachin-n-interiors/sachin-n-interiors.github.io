@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sachin N Interiors | Interior Designer for Homes, Offices and Shops</title>
+<meta name="description" content="Sachin N Interiors designs beautiful homes, offices and commercial spaces. See completed residential, commercial and office interior projects, plans and 3D views. WhatsApp +91 83560 49782.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Sachin N Interiors | Interior Designer">
+<meta property="og:description" content="See our completed home, office and commercial interior designs.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Sachin N Interiors","description":"Interior design for homes, offices and commercial spaces.","telephone":"+918356049782","url":"https://sachin-n-interior.netlify.app","sameAs":["https://www.instagram.com/sachin_n_interiors","https://www.facebook.com/share/1A41Dmz1N1/","https://youtube.com/@sachin_n_interiors"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F4EC;--card:#fff;--tx:#4A5420;--mut:#6E7752;--ac:#6B7F2A;--ink:#4A5420;--on:#fff;--line:#DCDCC8;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13160C;--card:#1C2012;--tx:#D6DFA3;--mut:#A3AC78;--ac:#A9BC5A;--ink:#D6DFA3;--on:#13160C;--line:#2D3320;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#13160C;--card:#1C2012;--tx:#D6DFA3;--mut:#A3AC78;--ac:#A9BC5A;--ink:#D6DFA3;--on:#13160C;--line:#2D3320;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font:400 15px/1.5 Figtree,system-ui,sans-serif;max-width:560px;margin:auto;min-height:100vh}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;letter-spacing:-.01em}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.mut{color:var(--mut)}.fine{font-size:12.5px;color:var(--mut);margin-top:14px}
+#app{padding-bottom:84px}
+/* login */
+.login{padding:44px 24px 24px}
+.login h1{font-size:34px;margin:18px 0 4px}
+.plan-art{width:100%;height:150px;color:var(--ac);margin-bottom:4px}
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;margin:26px 0 18px}
+.seg button{flex:1;padding:9px;border-radius:9px;color:var(--mut);font-weight:500}
+.seg .on{background:var(--ink);color:var(--on)}
+label{display:block;font-weight:500;margin-bottom:6px}
+input{width:100%;font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 14px}
+.row{display:flex;gap:8px}.cc{padding:13px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.btn{width:100%;margin-top:14px;padding:14px;border-radius:10px;background:var(--ink);color:var(--on);font-weight:600}
+.btn.g{background:var(--card);color:var(--tx);border:1px solid var(--line);display:flex;gap:10px;justify-content:center}
+.ghost{width:100%;margin-top:8px;padding:10px;color:var(--mut)}
+#err{color:#C0392B;font-size:13.5px;min-height:20px;margin-top:8px}
+/* app */
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 20px 8px}
+.top b{font-family:"Bodoni Moda",Georgia,serif;font-size:20px;font-weight:700}
+.hero{margin:8px 20px 20px;background:var(--ink);color:var(--on);border-radius:18px;padding:22px 22px 20px;position:relative;overflow:hidden}
+.hero svg{position:absolute;right:-18px;top:-8px;width:62%;opacity:.28;color:var(--on)}
+.hero h2{font-size:34px;line-height:1.12;max-width:12ch;position:relative}
+.hero p{margin:8px 0 16px;opacity:.8;max-width:30ch;position:relative}
+.ticks{list-style:none;padding:0;margin:14px 0 18px;display:grid;gap:9px;position:relative}
+.ticks li{display:flex;align-items:center;gap:10px;font-size:15px}
+.hero .ticks svg{position:static;width:18px;height:18px;opacity:1;flex:none;color:var(--on)}
+.cta{display:flex;gap:10px;position:relative}
+.cta a{padding:10px 16px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--on);color:var(--ink)}
+.cta a+a{background:transparent;color:var(--on);border:1px solid currentColor}
+.sec{padding:0 20px}.sec h2{font-size:21px;margin:6px 0 12px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 20px 14px;scrollbar-width:none}
+.chips button{white-space:nowrap;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--mut)}
+.chips .on{background:var(--ink);color:var(--on);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer}
+.card .th{aspect-ratio:4/3;position:relative}
+.tag{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:3px 9px;border-radius:999px}
+.ci{padding:10px 12px 12px}.ci h3{font-size:15px;line-height:1.25}.ci p{font-size:12.5px}
+.feat{display:grid;gap:12px;padding:0 20px 22px}.feat .card{display:flex}.feat .th{width:42%;aspect-ratio:auto;min-height:110px}.feat .ci{flex:1;align-self:center}
+/* detail */
+.back{padding:14px 20px 4px;color:var(--mut);font-weight:500}
+.dh{margin:6px 20px 14px;border-radius:16px;min-height:150px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
+.dh h2{font-size:26px}
+.sub{display:flex;gap:6px;margin:0 20px 12px;border-bottom:1px solid var(--line)}
+.sub button{padding:9px 10px;color:var(--mut);font-weight:500;border-bottom:2px solid transparent}
+.sub .on{color:var(--tx);border-color:var(--ac)}
+.mg{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 20px}
+.m{aspect-ratio:4/3;border-radius:12px;overflow:hidden;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;cursor:zoom-in;background:#222}
+.m b{font-size:26px}.m span{position:absolute;left:8px;bottom:6px;font-size:12px;background:rgba(0,0,0,.5);padding:2px 8px;border-radius:999px}
+.m img,.m video{width:100%;height:100%;object-fit:cover}
+.m.plan{background:var(--card);color:var(--ac);border:1px solid var(--line)}.m.plan svg{width:80%}
+.m.plan span{color:#fff}
+.add{display:block;margin:14px 20px;padding:12px;text-align:center;border:1px dashed var(--ac);border-radius:12px;color:var(--ac);font-weight:600;cursor:pointer}
+.add input{display:none}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 20px}
+.fold{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:2px;cursor:pointer;color:var(--ac)}
+.fold b{color:var(--tx);font-weight:600;margin-top:6px}.fold small{color:var(--mut)}
+.ri{font-size:30px;line-height:1}
+.ri svg{display:block}
+.m span{max-width:calc(100% - 16px);line-height:1.3}
+.nv{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.2);color:#fff;font-size:30px;line-height:1;z-index:2}
+.pv{left:10px}.nx{right:10px}
+.lc{position:absolute;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;color:#fff;font-size:14px}
+select{width:100%;font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 14px}
+.del{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-size:14px;z-index:2}
+#lb .del{display:none}
+.done{position:absolute;right:8px;top:8px;background:var(--ac);color:var(--on);font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
+.wa{display:block;margin:6px 20px 0;padding:14px;border-radius:12px;background:#1FA855;color:#fff;text-align:center;font-weight:600;text-decoration:none}
+/* connect */
+.links{display:grid;gap:10px;padding:0 20px}
+.links a{display:flex;gap:14px;align-items:center;padding:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none}
+.links i{font-style:normal;font-size:22px;width:36px;text-align:center}
+.links small{display:block;color:var(--mut);line-height:1.3}
+.links i svg{display:block;margin:auto}
+.fab{position:fixed;right:16px;bottom:calc(76px + env(safe-area-inset-bottom,0px));width:54px;height:54px;border-radius:50%;background:#1FA855;color:#fff;display:grid;place-items:center;font-size:26px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:5}
+/* nav + lightbox */
+nav{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:560px;display:flex;background:var(--card);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+nav button{flex:1;padding:6px;color:var(--mut);font-size:12.5px;display:grid;justify-items:center;gap:1px}
+nav button i{font-style:normal;font-size:20px}nav .on{color:var(--ac);font-weight:600}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:9;padding:16px}
+#lb.show{display:flex}#lb .m{width:100%;max-width:900px;aspect-ratio:auto;max-height:86vh;cursor:default}
+#lb .m img,#lb .m video{object-fit:contain;max-height:86vh}#lb .m:not(:has(img,video)){aspect-ratio:4/3}
+#lb .x{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:16px;color:#fff;font-size:30px}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}.card:active{transform:scale(.98)}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><h1>Sachin N Interiors</h1><p>Interior design for homes, offices and commercial spaces. Residential, commercial and office space projects, 2D plans and 3D views. WhatsApp +91 83560 49782.</p></noscript>
+<div id="lb" role="dialog" aria-label="Preview"></div>
+<script>
+/* ===== 1. EDIT YOUR DETAILS HERE ===== */
+const CFG={
+  brand:"Sachin N Interiors",
+  tag:"Interior design for homes that feel like you",
+  whatsapp:"918356049782",            // country code + number, no + or spaces
+  phone:"+918356049782",
+  ownerPhone:"+918356049782",   // sirf is number se owner login/post ho sakta hai
+  shareUrl:"https://sachin-n-interior.netlify.app",
+  firebase:{apiKey:"AIzaSyAtDNeXpExmciEiWyTAf0hJpcgzyQYfi6E",authDomain:"sachin-interiors-c2ff8.firebaseapp.com",projectId:"sachin-interiors-c2ff8",appId:"1:134032417931:web:d928fbfbf5aa42d774a08e"},   // Firebase se mili details yahan daalein (app me photo post karne ke liye)   // yahan apna public link daalein (Netlify/GitHub Pages), jaise https://sachin-interiors.netlify.app
+  gmb:"https://g.page/r/YOUR_GOOGLE_BUSINESS_ID",
+  instagram:"https://www.instagram.com/sachin_n_interiors",
+  facebook:"https://www.facebook.com/share/1A41Dmz1N1/",
+  youtube:"https://youtube.com/@sachin_n_interiors",
+  address:"Your office address, City, State, PIN",
+  maps:"https://maps.google.com/?q=Your+office+address"
+};
+/* ===== 2. YOUR PROJECTS =====
+   To use real files, set src on any item, e.g. {l:"Living room",src:"https://your-cdn.com/living.jpg"}
+   Videos: {l:"Walkthrough",v:1,src:"https://your-cdn.com/tour.mp4"}  (host big files on a CDN, not inside this page) */
+/* Room folders: every room gets its own folder in each project */
+const ROOMS=["Living room","Bedroom","Kitchen","Dining","Bathroom","Kids room","Pooja room","Balcony"];
+const GROUPS=[["Browse designs by room",ROOMS],["Our completed projects",["Residential","Commercial","Office space"]],["Plans and 3D views",["2D plans","3D views"]]],ALL=GROUPS.flatMap(g=>g[1]);
+const P=[
+["3BHK Modern Luxe","Residential","1,450 sq ft","2025","#d4a574","#4a3728"],
+["Heritage Villa","Residential","4,200 sq ft","2024","#9fb8a0","#2f4a3a"],
+["Minimal Studio Flat","Residential","620 sq ft","2025","#b8c4d6","#38465c"],
+["Modular Kitchen","Residential","210 sq ft","2024","#e0b88f","#6b3f2a"],
+["Boutique Office","Office space","1,800 sq ft","2023","#c8b6d9","#473a5c"],
+["Penthouse Suite","Residential","3,100 sq ft","2026","#e3c27d","#3b3326"],
+["Retail Showroom","Commercial","2,400 sq ft","2025","#a9c2b5","#2f4a45"],
+["Cafe and Lounge","Commercial","1,100 sq ft","2024","#d9b5a0","#5a3a30"],
+["Corporate Workspace","Office space","5,200 sq ft","2026","#b5bfd0","#2f3a52"]
+].map((a,i)=>({id:i,title:a[0],type:a[1],area:a[2],year:a[3],c:[a[4],a[5]],
+  plans:["Floor plan","Furniture layout"].map(l=>({l,plan:1})),
+  v3:["Living room","Master bedroom","Kitchen"].map(l=>({l})),
+  rooms:ROOMS.reduce((o,r)=>(o[r]=[1,2].map(n=>({l:r+" "+n,ph:1})),o),{}), /* real photos: p.rooms["Bedroom"]=[{l:"Master bedroom",src:"https://...jpg"}] */
+  videos:[{l:"Walkthrough",v:1}]})).filter(()=>false); /* sample projects removed */
+
+/* ===== app code ===== */
+const $=s=>document.querySelector(s);
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+const set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const del=k=>{try{localStorage.removeItem(k)}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let S={tab:"home",f:"All",p:null,sub:"plans",mode:"mobile",step:1,id:""};
+const SUBS={plans:["2D plans","plans"],v3:["3D views","v3"],photos:["Photos","photos"],videos:["Videos","videos"]};
+const LINKS=()=>[
+["💬","WhatsApp","Chat on +91 83560 49782","https://wa.me/"+CFG.whatsapp+"?text="+encodeURIComponent("Hi, I’d like to discuss an interior project.")],
+["📍","Google Business Profile","See reviews and directions",CFG.gmb],
+["📸","Instagram","Latest finished homes",CFG.instagram],
+["👍","Facebook","Updates and offers",CFG.facebook],
+["▶️","YouTube","Full project walkthroughs",CFG.youtube],
+["📞","Call us",CFG.phone,"tel:"+CFG.phone],
+["🏢","Office address",CFG.address,CFG.maps]].filter(l=>!/YOUR|Your office/.test(l[2]+l[3])); /* hides links you haven’t filled in yet */
+
+const SV=(p,c)=>`<svg viewBox="0 0 24 24" width="30" height="30" fill="${c}" aria-hidden="true"><path d="${p}"/></svg>`;
+const ICONS={
+ WhatsApp:SV("M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z","#25D366"),
+ YouTube:SV("M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z","#FF0000"),
+ Facebook:SV("M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z","#1877F2"),
+ Instagram:`<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="url(#ig)" stroke-width="2" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".4" stop-color="#FA7E1E"/><stop offset=".7" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="url(#ig)"/></svg>`
+};
+const ico=l=>ICONS[l[1]]||l[0];
+/* ROOM GALLERY: put photos in images/<room>/1.jpg, 2.jpg, 3.jpg ... (folders: living-room, bedroom, kitchen, dining, bathroom, kids-room, pooja-room, balcony). No code change needed. */
+const RI={"Living room":"🛋️","Bedroom":"🛏️","Kitchen":"🍳","Dining":"🍽️","Bathroom":"🛁","Kids room":"🧸","Pooja room":"🪔","Balcony":"🌿"};
+Object.assign(RI,{"Balcony":`<svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect x="21" y="7" width="6" height="5" rx="1" fill="#c1673e"/><circle cx="24" cy="5" r="3.2" fill="#4caf50"/><rect x="3" y="12" width="26" height="2.2" rx="1" fill="#6d4c41"/><g stroke="#8d6e63" stroke-width="1.6" stroke-linecap="round"><path d="M6 14v10M10.5 14v10M15 14v10M19.5 14v10M24 14v10M28 14v10"/></g><rect x="2" y="24" width="28" height="3.2" rx="1.2" fill="#8d6e63"/></svg>`,"Residential":"🏠","Commercial":"🏬","Office space":"🏢","2D plans":"📐","3D views":"🧊"});
+const EXTS=["jpg","jpeg","png","webp"],MAXN=40,GAL={};
+const fmtDate=v=>v?v.split("-").reverse().join("-"):"";
+const slug=r=>r.toLowerCase().replace(/\s+/g,"-");
+const probe=u=>new Promise(res=>{const i=new Image();i.onload=()=>res(u);i.onerror=()=>res(null);i.src=u});
+async function loadRoom(r){
+  if(r in GAL)return;
+  GAL[r]=null;const out=[];
+  for(let n=1;n<=MAXN;n++){
+    const hit=(await Promise.all(EXTS.map(e=>probe("images/"+slug(r)+"/"+n+"."+e)))).find(Boolean);
+    if(!hit)break;out.push({l:r+" "+n,src:hit});
+  }
+  (await posts("room",r)).sort((a,b)=>b.t-a.t).forEach(x=>out.push({l:r,src:x.img,id:x.id,title:x.title||"",year:x.year||"",dt:x.dt||"",cap:[x.title,x.year,x.dt].filter(Boolean).join(", ")}));
+  let caps={};
+  try{const t=await(await fetch("images/"+slug(r)+"/info.txt")).text();t.split(/\r?\n/).forEach(x=>{const k=x.match(/^\s*(\d+)\s*=\s*(.+)$/);if(k)caps[k[1]]=k[2].trim()})}catch(e){}
+  out.forEach((m,i)=>{if(!m.id&&caps[i+1])m.cap=caps[i+1]});
+  GAL[r]=out;
+  document.querySelectorAll("[data-cnt]").forEach(el=>{if(el.dataset.cnt===r)el.textContent=out.length?out.length+" designs":"Coming soon"});
+  if(S.tab==="designs"&&S.rm===r&&S.p===null)render();
+}
+const roomBtns=(L=ROOMS)=>`<div class="fg">${L.map(r=>`<div class="fold" data-rm="${r}" tabindex="0"><span class="ri">${RI[r]}</span><b>${r}</b><small data-cnt="${r}">${Array.isArray(GAL[r])?(GAL[r].length?GAL[r].length+" designs":"Coming soon"):"View designs"}</small></div>`).join("")}</div>`;
+/* COMPLETED PROJECTS: projects/1/cover.jpg (card photo), projects/1/bedroom/1.jpg ..., projects/1/plans/1.jpg, projects/1/3d/1.jpg. Number = order in the P list. */
+async function loadCover(i){const u=(await Promise.all(EXTS.map(e=>probe("projects/"+(i+1)+"/cover."+e)))).find(Boolean);if(u){P[i].cover=u;document.querySelectorAll('[data-p="'+i+'"] .th').forEach(el=>el.style.background="url("+u+") center/cover")}}
+async function scan(base){const out=[];for(let n=1;n<=MAXN;n++){const u=(await Promise.all(EXTS.map(e=>probe(base+"/"+n+"."+e)))).find(Boolean);if(!u)break;out.push(u)}return out}
+function loadProj(i){const p=P[i];if(p.loaded)return;p.loaded=1;const b="projects/"+(i+1)+"/";
+  Promise.all([...ROOMS.map(r=>scan(b+slug(r))),scan(b+"plans"),scan(b+"3d"),posts("project",i)]).then(a=>{
+    ROOMS.forEach((r,k)=>{if(a[k].length)p.rooms[r]=a[k].map((src,j)=>({l:r+" "+(j+1),src}))});
+    const n=ROOMS.length;
+    if(a[n].length)p.plans=a[n].map((src,j)=>({l:"Plan "+(j+1),src}));
+    if(a[n+1].length)p.v3=a[n+1].map((src,j)=>({l:"3D view "+(j+1),src}));
+    (a[n+2]||[]).forEach(x=>{const rr=p.rooms[x.room];if(!rr)return;const f=rr.filter(m=>!m.ph&&!m.id);f.push({l:x.room,src:x.img,id:x.id});p.rooms[x.room]=f});
+    if(S.p===i)render()})}
+/* OWNER POSTING (Firebase): fill CFG.firebase to turn on. Photos are shrunk and saved in Firestore so every client sees them instantly. */
+let FB=null,DB=null,AUTH=null,OWNER=false,RC=null,CONF=null;
+function fbInit(){
+  const c=CFG.firebase;if(!c||!c.projectId)return Promise.resolve(null);
+  if(FB)return FB;
+  const L=u=>new Promise((ok,no)=>{const s=document.createElement("script");s.src=u;s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+  const B="https://www.gstatic.com/firebasejs/10.12.2/firebase-";
+  FB=L(B+"app-compat.js").then(()=>Promise.all([L(B+"auth-compat.js"),L(B+"firestore-compat.js")])).then(()=>{firebase.initializeApp(c);DB=firebase.firestore();AUTH=firebase.auth();AUTH.onAuthStateChanged(u=>{OWNER=!!u&&(!CFG.ownerPhone||u.phoneNumber===CFG.ownerPhone);if(S.tab==="owner"||(S.tab==="designs"&&S.rm))render()});return DB}).catch(()=>null);
+  return FB;
+}
+const posts=(f,v)=>fbInit().then(db=>db?db.collection("posts").where(f,"==",v).limit(60).get().then(s=>s.docs.map(d=>({id:d.id,...d.data()}))).catch(()=>[]):[]);
+const shrink=f=>new Promise((ok,no)=>{const i=new Image(),u=URL.createObjectURL(f);i.onload=()=>{const k=Math.min(1,1100/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);c.getContext("2d").drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL("image/jpeg",.72))};i.onerror=no;i.src=u});
+const TK=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.6"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>`;
+const planSVG=()=>`<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="4" width="112" height="72"/><path d="M48 4v40M4 44h70M74 44v32M48 24h26M92 4v26h24"/><path d="M20 44a9 9 0 0 0 9-9M74 60a8 8 0 0 1 8-8" stroke-width=".8"/></svg>`;
+
+function media(m,i,c){
+  if(m.src)return `<div class="m" data-i="${i}">${m.v?`<video src="${esc(m.src)}" controls preload="metadata" playsinline></video>`:`<img src="${esc(m.src)}" loading="lazy" decoding="async" alt="${esc(m.l)}">`}${m.cap?`<span>${esc(m.cap)}</span>`:""}${OWNER&&m.id?`<button class="del" data-del="${m.id}" aria-label="Delete">✕</button><button class="del" style="right:40px" data-edit="${m.id}" aria-label="Edit details">✎</button>`:""}</div>`;
+  if(m.plan)return `<div class="m plan" data-i="${i}" tabindex="0">${planSVG()}<span>${esc(m.l)}</span></div>`;
+  return `<div class="m" data-i="${i}" tabindex="0" style="background:linear-gradient(${135+i*28}deg,${c[0]},${c[1]})"><b>${m.v?"▶":"◧"}</b><span>${esc(m.l)}</span></div>`;
+}
+const card=p=>`<article class="card" data-p="${p.id}" tabindex="0"><div class="th" style="background:${p.cover?`url(${p.cover}) center/cover`:`linear-gradient(135deg,${p.c[0]},${p.c[1]})`}"><span class="tag">${p.type}</span><span class="done">✓ Completed</span></div><div class="ci"><h3>${p.title}</h3><p class="mut">${p.area}, ${p.year}</p></div></article>`;
+
+function login(){
+  const M={mobile:"Mobile",email:"Email",google:"Google"};
+  let f;
+  if(S.mode==="google")f=`<button class="btn g" data-act="google"><b style="color:#4285F4">G</b> Continue with Google</button>`;
+  else if(S.step===1)f=`<label for="id">${S.mode==="mobile"?"Mobile number":"Email address"}</label>`+
+    (S.mode==="mobile"?`<div class="row"><span class="cc">+91</span><input id="id" inputmode="tel" maxlength="10" placeholder="10-digit number" autocomplete="tel-national"></div>`:`<input id="id" type="email" placeholder="you@example.com" autocomplete="email">`)+
+    `<button class="btn" data-act="send">Send code</button>`;
+  else f=`<label for="otp">Enter the 6-digit code sent to ${esc(S.id)}</label><input id="otp" inputmode="numeric" maxlength="6" placeholder="6-digit code" autocomplete="one-time-code"><button class="btn" data-act="verify">Verify and open</button><button class="ghost" data-act="back">Use a different ${S.mode==="mobile"?"number":"email"}</button>`;
+  $("#app").innerHTML=`<div class="login"><svg class="plan-art" viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="224" height="134"/><path d="M96 8v78M8 86h140M148 86v56M96 48h52M184 8v50h48M60 86v56"/><path d="M40 86a20 20 0 0 0 20-20M148 120a16 16 0 0 1 16-16" stroke-width="1"/></svg>
+  <h1>${CFG.brand}</h1><p class="mut">${CFG.tag}</p>
+  <div class="seg" role="tablist">${Object.keys(M).map(m=>`<button role="tab" class="${S.mode===m?"on":""}" data-m="${m}">${M[m]}</button>`).join("")}</div>
+  ${f}<p id="err" role="alert"></p><button class="ghost" data-act="skip">Continue without login</button><p class="fine">Signing in only opens the app. We never ask for your name, address or any other personal details.</p></div>`;
+}
+
+function shell(inner){
+  const T=[["home","⌂","Home"],["designs","◫","Designs"],["connect","✆","Contact"]];
+  $("#app").innerHTML=`<div class="top"><b>${CFG.brand}</b></div>${inner}<a class="fab" href="https://wa.me/${CFG.whatsapp}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">${ICONS.WhatsApp.replace("#25D366","#fff")}</a><nav>${T.map(t=>`<button data-t="${t[0]}" class="${S.tab===t[0]&&S.p===null?"on":""}"><i>${t[1]}</i>${t[2]}</button>`).join("")}</nav>`;
+}
+function ownerView(){
+  if(!OWNER){RC=null;shell(`<div class="sec"><h2>Owner login</h2></div><div style="padding:0 20px"><label for="oe">Owner mobile number</label><div class="row"><span class="cc">+91</span><input id="oe" inputmode="tel" maxlength="10" placeholder="10-digit number" autocomplete="tel-national"></div><div id="rc"></div><button class="btn" data-act="osend">Send OTP</button><div id="ostep" hidden><label for="oo" style="margin-top:14px">Enter OTP</label><input id="oo" inputmode="numeric" maxlength="6" placeholder="6-digit code" autocomplete="one-time-code"><button class="btn" data-act="olog">Verify and login</button></div><p id="oerr" class="fine">${CFG.firebase&&CFG.firebase.projectId?"":"Firebase setup is not done yet. Add the Firebase details in the file first."}</p></div>`);fbInit();return}
+  shell(`<div class="sec"><h2>Post designs</h2></div><div style="padding:0 20px"><label for="pr">Room</label><select id="pr">${ALL.map(r=>`<option>${r}</option>`).join("")}</select><label for="pt" style="margin-top:10px">Project name</label><input id="pt" placeholder="e.g. 3BHK Modern Luxe"><label for="py" style="margin-top:10px">Year</label><input id="py" inputmode="numeric" maxlength="4" placeholder="e.g. 2025"><label for="pd" style="margin-top:10px">Date (optional)</label><input id="pd" type="date"><label class="add" style="margin:14px 0">+ Choose photos<input type="file" id="pf" multiple accept="image/*"></label><button class="btn" data-act="opost">Post</button><p id="oerr" class="fine"></p><button class="ghost" data-act="ologout">Owner logout</button></div>`);
+}
+const groupsHTML=()=>GROUPS.map(g=>`<div class="sec" style="margin-top:14px"><h2>${g[0]}</h2></div>${roomBtns(g[1])}`).join("");
+function rooms(){shell(groupsHTML())}
+const ownerBox=()=>`<div class="sec" style="margin-top:18px"><h2>Add photos to this folder</h2></div><div style="padding:0 20px"><label class="add" style="margin:0 0 12px">+ Choose photos from phone<input type="file" id="pf" multiple accept="image/*"></label><label for="pt">Completed project name</label><input id="pt" placeholder="e.g. 3BHK Modern Luxe"><label for="py" style="margin-top:10px">Year</label><input id="py" inputmode="numeric" maxlength="4" placeholder="e.g. 2025"><label for="pd" style="margin-top:10px">Date (optional)</label><input id="pd" type="date"><button class="btn" data-act="opost">Post to ${S.rm}</button><p id="oerr" class="fine"></p></div>`;
+function roomView(){
+  const r=S.rm,L=GAL[r],c=["#a9bc5a","#4a5420"];
+  shell(`<button class="back" data-act="rooms2">‹ All rooms</button><div class="sec"><h2>${r}</h2></div><p class="fine" style="padding:0 20px;margin:-6px 0 12px">All designed and delivered by ${CFG.brand}</p>${!L&&L!==undefined&&L!==0||L===undefined?`<p class="fine" style="padding:0 20px">Loading designs…</p>`:L.length?`<div class="mg">${L.map((m,i)=>media(m,i,c)).join("")}</div>`:`<p class="fine" style="padding:0 20px">Designs will be added here soon.</p>`}<a class="wa" style="margin-top:16px" target="_blank" rel="noopener" href="https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent("Hi "+CFG.brand+", I like your "+r+" designs. Can we talk?")}">Enquire on WhatsApp</a>${OWNER?ownerBox():`<button class="ghost" data-act="owner" style="margin-top:14px">Owner login</button>`}`);
+  loadRoom(r);
+}
+function home(){
+  shell(`<section class="hero"><svg viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="224" height="134"/><path d="M96 8v78M8 86h140M148 86v56M96 48h52M184 8v50h48"/></svg>
+  <h2>Elevate your home with us</h2><ul class="ticks"><li>${TK}Space Planning</li><li>${TK}Designing</li><li>${TK}Execution</li></ul>
+  <div class="cta"><a href="https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent("Hi "+CFG.brand+", I’d like to discuss my home interiors.")}" target="_blank" rel="noopener">WhatsApp us</a><a href="tel:${CFG.phone}">Call</a></div></section>
+  ${groupsHTML()}
+  <div class="sec"><h2>Follow our work</h2></div><div class="links">${LINKS().filter(l=>/Instagram|Facebook|YouTube/.test(l[1])).map(l=>`<a href="${l[3]}" target="_blank" rel="noopener"><i>${ico(l)}</i><span>${l[1]}<small>${l[2]}</small></span></a>`).join("")}</div>`);
+}
+function projects(){
+  const cats=["All","Residential","Commercial","Office space"];
+  shell(`<div class="sec"><h2>Our completed projects</h2></div><div class="chips">${cats.map(c=>`<button data-f="${c}" class="${S.f===c?"on":""}">${c}</button>`).join("")}</div><div class="grid">${P.filter(p=>S.f==="All"||p.type===S.f).map(card).join("")}</div>`);
+}
+function folders(p){return `<div class="fg">${ROOMS.map(r=>{const n=p.rooms[r].filter(m=>!m.ph).length;return `<div class="fold" data-r="${r}" tabindex="0"><svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><b>${r}</b><small>${n?n+" photos":"Sample photos"}</small></div>`}).join("")}</div>`}
+function detail(){
+  loadProj(S.p);const p=P[S.p],inRoom=S.sub==="photos"&&S.room,list=S.sub==="photos"?(inRoom?p.rooms[S.room]:[]):p[SUBS[S.sub][1]];
+  shell(`<button class="back" data-act="list">‹ All projects</button>
+  <div class="dh" style="background:linear-gradient(135deg,${p.c[0]},${p.c[1]})"><h2>${p.title}</h2><p>${p.type}, ${p.area}, ${p.year}</p></div>
+  <div class="sub">${Object.keys(SUBS).map(k=>`<button data-s="${k}" class="${S.sub===k?"on":""}">${SUBS[k][0]}</button>`).join("")}</div>
+  ${inRoom?`<button class="back" data-act="rooms" style="padding:0 20px 10px">‹ ${S.room}</button>`:""}${S.sub==="photos"&&!S.room?folders(p):`<div class="mg">${list.map((m,i)=>media(m,i,p.c)).join("")}</div>`}
+  ${S.sub==="photos"&&!S.room?"":`<label class="add">+ Add ${S.sub==="photos"?"photos to "+S.room:S.sub==="plans"?"2D plans":S.sub==="v3"?"3D views":"videos"}<input type="file" id="fi" multiple accept="${S.sub==="videos"?"video/*":"image/*"}"></label>`}
+  <a class="wa" target="_blank" rel="noopener" href="https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent("Hi, I liked the project “"+p.title+"”. Can we talk?")}">Ask about this project</a>`);
+}
+function connect(){
+  shell(`<div class="sec"><h2>Chat with us on WhatsApp</h2></div><a class="wa" target="_blank" rel="noopener" href="https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent("Hi "+CFG.brand+", I’d like to discuss my home interiors.")}" style="display:flex;gap:10px;justify-content:center;align-items:center">${ICONS.WhatsApp.replace("#25D366","#fff")}WhatsApp +91 83560 49782</a><div class="sec"><h2 style="margin-top:20px">Find us online</h2></div><div class="links">${LINKS().map(l=>`<a href="${l[3]}" target="_blank" rel="noopener"><i>${ico(l)}</i><span>${l[1]}<small>${esc(l[2])}</small></span></a>`).join("")}</div><div style="padding:0 20px"><button class="btn" data-act="share">Share this app</button>${CFG.firebase&&CFG.firebase.projectId?`<button class="ghost" data-act="owner">Owner: post designs</button>`:""}${get("sess")?`<button class="ghost" data-act="out">Sign out</button>`:`<button class="ghost" data-act="login">Client login</button>`}</div>`);
+}
+function render(){
+  if(!get("sess")&&S.login)return login();
+  ALL.forEach(loadRoom);
+  P.forEach((p,i)=>{if(p.cover===undefined){p.cover=null;loadCover(i)}});
+  S.p!==null?detail():({home,projects,connect,designs:()=>S.rm?roomView():rooms(),owner:ownerView})[S.tab]();
+  window.scrollTo(0,0);
+}
+
+const LB={list:[],i:0};
+function showLb(){const t=LB.list[LB.i];if(!t)return;const many=LB.list.length>1;$("#lb").innerHTML=`<button class="x" aria-label="Close">×</button>${many?`<button class="nv pv" data-nav="-1" aria-label="Previous">‹</button><button class="nv nx" data-nav="1" aria-label="Next">›</button><div class="lc">${LB.i+1} / ${LB.list.length}</div>`:""}`+t.outerHTML;$("#lb").classList.add("show")}
+function lbGo(d){const n=LB.list.length;if(n<2)return;LB.i=(LB.i+d+n)%n;showLb()}
+(function(){let sx=0,sy=0;const L=$("#lb");L.addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});L.addEventListener("touchend",e=>{const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)lbGo(dx<0?1:-1)},{passive:true})})();
+document.addEventListener("click",e=>{
+  const lb=$("#lb");
+  if(e.target.closest("#lb")){const nb=e.target.closest("[data-nav]");if(nb){lbGo(+nb.dataset.nav);return}if(!e.target.closest("video"))lb.classList.remove("show");return}
+  const t=e.target.closest("[data-act],[data-m],[data-f],[data-p],[data-t],[data-s],[data-r],[data-rm],[data-hf],[data-del],[data-edit],.m");if(!t)return;
+  const d=t.dataset,err=m=>{const x=$("#err");if(x)x.textContent=m};
+  if(d.del){if(!confirm("Delete this photo?"))return;DB.collection("posts").doc(d.del).delete().then(()=>{Object.keys(GAL).forEach(k=>{if(Array.isArray(GAL[k]))GAL[k]=GAL[k].filter(m=>m.id!==d.del)});P.forEach(p=>Object.keys(p.rooms).forEach(k=>{p.rooms[k]=p.rooms[k].filter(m=>m.id!==d.del)}));render()}).catch(()=>alert("Could not delete."));return}
+  if(d.edit){let it;Object.keys(GAL).forEach(k=>{if(Array.isArray(GAL[k]))GAL[k].forEach(m=>{if(m.id===d.edit)it=m})});const a=prompt("Completed project name",it&&it.title||"");if(a===null)return;const b=prompt("Year (example: 2025)",it&&it.year||"");if(b===null)return;const c=prompt("Date (example: 15-03-2025, optional)",it&&it.dt||"");if(c===null)return;const u={title:a.trim(),year:b.trim(),dt:c.trim()};DB.collection("posts").doc(d.edit).update(u).then(()=>{if(it){Object.assign(it,u);it.cap=[u.title,u.year,u.dt].filter(Boolean).join(", ")}render()}).catch(()=>alert("Could not save."));return}
+  if(d.m){S.mode=d.m;S.step=1;return login()}
+  if(d.f){S.f=d.f;S.hf=d.f;return render()}
+  if(d.hf){S.hf=d.hf;S.f=d.hf;return render()}
+  if(d.p){S.p=+d.p;S.sub="plans";S.room=null;return render()}
+  if(d.t){S.tab=d.t;S.p=null;S.rm=null;return render()}
+  if(d.rm){S.tab="designs";S.p=null;S.rm=d.rm;return render()}
+  if(d.s){S.sub=d.s;S.room=null;return render()}
+  if(d.r){S.room=d.r;return render()}
+  if(t.classList.contains("m")){LB.list=[...t.parentElement.querySelectorAll(".m")];LB.i=LB.list.indexOf(t);showLb();return}
+  switch(d.act){
+    case"send":{const v=$("#id").value.trim();
+      if(S.mode==="mobile"?!/^\d{10}$/.test(v):!/^\S+@\S+\.\S+$/.test(v))return err(S.mode==="mobile"?"Enter a valid 10-digit mobile number.":"Enter a valid email address.");
+      S.id=S.mode==="mobile"?"+91 "+v:v;S.step=2;login();break}
+    case"verify":if(!/^\d{6}$/.test($("#otp").value.trim()))return err("Enter the 6-digit code.");
+      set("sess",S.mode);S.step=1;render();break; /* DEMO: replace with real OTP check (see notes) */
+    case"back":S.step=1;login();break;
+    case"google":set("sess","google");render();break; /* DEMO: replace with Google sign-in */
+    case"owner":S.ret=S.rm;S.tab="owner";S.p=null;S.rm=null;render();break;
+    case"osend":{const n=$("#oe").value.trim(),x=$("#oerr");
+      if(!/^\d{10}$/.test(n)){x.textContent="Enter a valid 10-digit number.";break}
+      if(!CFG.firebase||!CFG.firebase.projectId){x.textContent="Firebase setup is not done yet.";break}
+      x.textContent="Sending OTP…";
+      fbInit().then(()=>{if(!AUTH)throw 0;if(RC){try{RC.clear()}catch(q){}RC=null}$("#rc").innerHTML="";RC=new firebase.auth.RecaptchaVerifier("rc",{size:"invisible"});return AUTH.signInWithPhoneNumber("+91"+n,RC)}).then(cr=>{CONF=cr;$("#ostep").hidden=false;$("#oerr").textContent="OTP sent by SMS to +91 "+n+"."}).catch(e=>{try{RC&&RC.clear()}catch(q){}RC=null;const y=$("#oerr");if(y)y.textContent="Could not send OTP ("+((e&&(e.code||e.message))||"unknown")+"). Check the Firebase setup and try again."});break}
+    case"olog":if(!CONF)break;CONF.confirm($("#oo").value.trim()).then(r=>{CONF=null;OWNER=!CFG.ownerPhone||r.user.phoneNumber===CFG.ownerPhone;if(!OWNER){AUTH.signOut();$("#oerr").textContent="This number is not the owner number.";return}if(S.ret){S.tab="designs";S.rm=S.ret;S.ret=null}render()}).catch(()=>{const x=$("#oerr");if(x)x.textContent="Wrong OTP. Try again."});break;
+    case"ologout":if(AUTH)AUTH.signOut();OWNER=false;S.tab="connect";render();break;
+    case"opost":{const fs=[...$("#pf").files],room=$("#pr")?$("#pr").value:S.rm,pj=-1,ti=$("#pt").value.trim(),yr=$("#py").value.trim(),dt=fmtDate($("#pd")?$("#pd").value:""),m=$("#oerr");
+      if(!fs.length){m.textContent="Choose photos first.";break}
+      m.textContent="Posting 0/"+fs.length+"…";let n=0;
+      (async()=>{try{for(const f of fs){const img=await shrink(f);await DB.collection("posts").add({room,project:pj,title:ti,year:yr,dt:dt,img,t:Date.now()});n++;m.textContent="Posted "+n+"/"+fs.length}
+        delete GAL[room];loadRoom(room);if(pj>=0)P[pj].loaded=0;m.textContent="Done. "+n+" photo(s) posted to "+room+"."}catch(e){m.textContent="Could not post ("+n+" done). Check Firestore rules and internet."}})();break}
+    case"skip":S.login=false;render();break;
+    case"login":S.login=true;login();break;
+    case"rooms2":S.rm=null;render();break;
+    case"rooms":S.room=null;render();break;
+    case"list":S.p=null;S.room=null;S.tab="projects";render();break;
+    case"share":{const u={title:CFG.brand,text:"See our interior design projects. WhatsApp: +91 83560 49782",url:CFG.shareUrl||(/androidplatform\.net/.test(location.href)?"":location.href.split("#")[0])};if(!u.url)delete u.url;if(navigator.share)navigator.share(u).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(u.url).then(()=>alert("Link copied"));break}
+    case"out":del("sess");S.step=1;S.login=false;render();break;
+  }
+});
+document.addEventListener("change",e=>{
+  if(e.target.id==="pf"){const x=$("#oerr");if(x)x.textContent=e.target.files.length+" photo(s) selected";return}
+  if(e.target.id!=="fi")return;
+  const p=P[S.p];
+  [...e.target.files].forEach(f=>{
+    const v=f.type.startsWith("video"),src=URL.createObjectURL(f); /* streams from disk, handles big files */
+    if(S.sub==="photos"&&S.room&&!v){const r=p.rooms[S.room].filter(m=>!m.ph);r.push({l:f.name,src});p.rooms[S.room]=r;return}
+    const bucket=v?"videos":SUBS[S.sub][1];
+    p[bucket].push({l:f.name,v:v?1:0,src});
+  });
+  
+  render();
+});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape")$("#lb").classList.remove("show");
+  if($("#lb").classList.contains("show")){if(e.key==="ArrowRight")lbGo(1);if(e.key==="ArrowLeft")lbGo(-1)}
+  if(e.key==="Enter"&&e.target.matches("#id,#otp"))document.querySelector(".btn[data-act]").click();
+  if(e.key==="Enter"&&e.target.matches("[data-p],[data-r],[data-rm],.m"))e.target.click();
+});
+render();
+</script>
+</body>
+</html>
